@@ -6,12 +6,12 @@
 <#
 .SYNOPSIS
 
-The installer for Badness 0.28.0
+The installer for Badness 1.0.0
 
 .DESCRIPTION
 
 This script detects what platform you're on and fetches an appropriate archive from
-https://github.com/jolars/badness/releases/download/v0.28.0
+https://github.com/jolars/badness/releases/download/v1.0.0
 then unpacks the binaries and installs them to the first of the following locations
 
     $env:XDG_BIN_HOME
@@ -36,25 +36,25 @@ param (
 )
 
 $app_name = 'Badness'
-$app_version = '0.28.0'
+$app_version = '1.0.0'
 if ($env:BADNESS_DOWNLOAD_URL) {
   $ArtifactDownloadUrls = @($env:BADNESS_DOWNLOAD_URL)
 } elseif ($env:INSTALLER_DOWNLOAD_URL) {
   $ArtifactDownloadUrls = @($env:INSTALLER_DOWNLOAD_URL)
 } elseif ($env:BADNESS_INSTALLER_GHE_BASE_URL) {
   $installer_base_url = $env:BADNESS_INSTALLER_GHE_BASE_URL
-  $ArtifactDownloadUrls = @("$installer_base_url/jolars/badness/releases/download/v0.28.0")
+  $ArtifactDownloadUrls = @("$installer_base_url/jolars/badness/releases/download/v1.0.0")
 } elseif ($env:BADNESS_INSTALLER_GITHUB_BASE_URL) {
   $installer_base_url = $env:BADNESS_INSTALLER_GITHUB_BASE_URL
-  $ArtifactDownloadUrls = @("$installer_base_url/jolars/badness/releases/download/v0.28.0")
+  $ArtifactDownloadUrls = @("$installer_base_url/jolars/badness/releases/download/v1.0.0")
 } else {
-  $ArtifactDownloadUrls = @("https://github.com/jolars/badness/releases/download/v0.28.0")
+  $ArtifactDownloadUrls = @("https://github.com/jolars/badness/releases/download/v1.0.0")
 }
 
 $auth_token = $env:BADNESS_GITHUB_TOKEN
 
 $receipt = @"
-{"binaries":["CARGO_DIST_BINS"],"binary_aliases":{},"cdylibs":["CARGO_DIST_DYLIBS"],"cstaticlibs":["CARGO_DIST_STATICLIBS"],"install_layout":"unspecified","install_prefix":"AXO_INSTALL_PREFIX","modify_path":true,"provider":{"source":"ingen","version":"0.4.1"},"source":{"app_name":"Badness","name":"badness","owner":"jolars","release_type":"github"},"version":"0.28.0"}
+{"binaries":["CARGO_DIST_BINS"],"binary_aliases":{},"cdylibs":["CARGO_DIST_DYLIBS"],"cstaticlibs":["CARGO_DIST_STATICLIBS"],"install_layout":"unspecified","install_prefix":"AXO_INSTALL_PREFIX","modify_path":true,"provider":{"source":"ingen","version":"0.4.1"},"source":{"app_name":"Badness","name":"badness","owner":"jolars","release_type":"github"},"version":"1.0.0"}
 "@
 if ($env:XDG_CONFIG_HOME) {
   $receipt_home = "${env:XDG_CONFIG_HOME}\Badness"

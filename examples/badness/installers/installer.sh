@@ -24,19 +24,19 @@ has_local 2>/dev/null || alias local=typeset
 set -u
 
 APP_NAME="Badness"
-APP_VERSION="0.28.0"
+APP_VERSION="1.0.0"
 if [ -n "${BADNESS_DOWNLOAD_URL:-}" ]; then
     ARTIFACT_DOWNLOAD_URLS="$BADNESS_DOWNLOAD_URL"
 elif [ -n "${INSTALLER_DOWNLOAD_URL:-}" ]; then
     ARTIFACT_DOWNLOAD_URLS="$INSTALLER_DOWNLOAD_URL"
 elif [ -n "${BADNESS_INSTALLER_GHE_BASE_URL:-}" ]; then
     INSTALLER_BASE_URL="$BADNESS_INSTALLER_GHE_BASE_URL"
-    ARTIFACT_DOWNLOAD_URLS="${INSTALLER_BASE_URL}/jolars/badness/releases/download/v0.28.0"
+    ARTIFACT_DOWNLOAD_URLS="${INSTALLER_BASE_URL}/jolars/badness/releases/download/v1.0.0"
 elif [ -n "${BADNESS_INSTALLER_GITHUB_BASE_URL:-}" ]; then
     INSTALLER_BASE_URL="$BADNESS_INSTALLER_GITHUB_BASE_URL"
-    ARTIFACT_DOWNLOAD_URLS="${INSTALLER_BASE_URL}/jolars/badness/releases/download/v0.28.0"
+    ARTIFACT_DOWNLOAD_URLS="${INSTALLER_BASE_URL}/jolars/badness/releases/download/v1.0.0"
 else
-    ARTIFACT_DOWNLOAD_URLS="https://github.com/jolars/badness/releases/download/v0.28.0"
+    ARTIFACT_DOWNLOAD_URLS="https://github.com/jolars/badness/releases/download/v1.0.0"
 fi
 if [ -n "${BADNESS_PRINT_VERBOSE:-}" ]; then
     PRINT_VERBOSE="$BADNESS_PRINT_VERBOSE"
@@ -66,7 +66,7 @@ fi
 AUTH_TOKEN="${BADNESS_GITHUB_TOKEN:-}"
 
 read -r RECEIPT <<EORECEIPT
-{"binaries":["CARGO_DIST_BINS"],"binary_aliases":{},"cdylibs":["CARGO_DIST_DYLIBS"],"cstaticlibs":["CARGO_DIST_STATICLIBS"],"install_layout":"unspecified","install_prefix":"AXO_INSTALL_PREFIX","modify_path":true,"provider":{"source":"ingen","version":"0.4.1"},"source":{"app_name":"Badness","name":"badness","owner":"jolars","release_type":"github"},"version":"0.28.0"}
+{"binaries":["CARGO_DIST_BINS"],"binary_aliases":{},"cdylibs":["CARGO_DIST_DYLIBS"],"cstaticlibs":["CARGO_DIST_STATICLIBS"],"install_layout":"unspecified","install_prefix":"AXO_INSTALL_PREFIX","modify_path":true,"provider":{"source":"ingen","version":"0.4.1"},"source":{"app_name":"Badness","name":"badness","owner":"jolars","release_type":"github"},"version":"1.0.0"}
 EORECEIPT
 
 # Some Linux distributions don't set HOME
@@ -120,10 +120,10 @@ usage() {
     cat <<EOF
 Badness-installer.sh
 
-The installer for Badness 0.28.0
+The installer for Badness 1.0.0
 
 This script detects what platform you're on and fetches an appropriate archive from
-https://github.com/jolars/badness/releases/download/v0.28.0
+https://github.com/jolars/badness/releases/download/v1.0.0
 then unpacks the binaries and installs them to the first of the following locations
 
     \$XDG_BIN_HOME
@@ -230,7 +230,7 @@ download_binary_and_run_installer() {
             _zip_ext=".tar.gz"
             _zip_depth="0"
             _checksum_style="sha256"
-            _checksum_value="1f796e6a9a3919aaa563dd9600a3a52bc018f13702f54e91ef63a78b6a1d0194"
+            _checksum_value="bc1aaedeeb9b42bd13ebb1d6f84c77e2fd5f76ff4c86835395998ee5baa3253c"
             _bins="badness"
             _bins_js_array='"badness"'
             _libs=""
@@ -245,7 +245,7 @@ download_binary_and_run_installer() {
             _zip_ext=".tar.gz"
             _zip_depth="0"
             _checksum_style="sha256"
-            _checksum_value="4c68f6f42955a4807ba05276df32241472dbb912df494baa52dd1ea3b27e5b65"
+            _checksum_value="23ef2c03df13159ba805800abc2a3a868289a03ff1ed261e7b74a9a68983338b"
             _bins="badness"
             _bins_js_array='"badness"'
             _libs=""
@@ -260,7 +260,7 @@ download_binary_and_run_installer() {
             _zip_ext=".tar.gz"
             _zip_depth="0"
             _checksum_style="sha256"
-            _checksum_value="08f4eac04f50f7df4b41ef512e24f2be7b05533276e5fac792e4b62b839a9749"
+            _checksum_value="ec7b3ccb4e5e74c157a19fd805f98a21e41bc8edc2dcdafccaf2f76a87fe2517"
             _bins="badness"
             _bins_js_array='"badness"'
             _libs=""
@@ -275,7 +275,7 @@ download_binary_and_run_installer() {
             _zip_ext=".tar.gz"
             _zip_depth="0"
             _checksum_style="sha256"
-            _checksum_value="d080667c42439c4a86157d1fab88d7d81fdcd5845fb7512f0dffc575949bae6a"
+            _checksum_value="0605bbaddd4c95acf72218d3ce0793ffe06996444595f0a37dcaaba8fe47a91f"
             _bins="badness"
             _bins_js_array='"badness"'
             _libs=""
@@ -290,7 +290,7 @@ download_binary_and_run_installer() {
             _zip_ext=".tar.gz"
             _zip_depth="0"
             _checksum_style="sha256"
-            _checksum_value="f11813f0ceda732fb9d31e581508a69f749085e246bc8fb5907ae90c26c73877"
+            _checksum_value="0bf28a638a396a6c324ebc83d8fa0e47c67e0d0948a82adeb5fb1de9cd828442"
             _bins="badness"
             _bins_js_array='"badness"'
             _libs=""
@@ -305,7 +305,7 @@ download_binary_and_run_installer() {
             _zip_ext=".zip"
             _zip_depth="0"
             _checksum_style="sha256"
-            _checksum_value="2c7e3ba9b8ebc6c1b07c604b6a6eb950db8cf353ec7d6ea5daf634ea4dffe783"
+            _checksum_value="4d85c9a71b2af2febe28c881336a479ae8c8dcf16b23b5f7f1031b4746bcf146"
             _bins="badness.exe"
             _bins_js_array='"badness.exe"'
             _libs=""
@@ -320,7 +320,7 @@ download_binary_and_run_installer() {
             _zip_ext=".tar.gz"
             _zip_depth="0"
             _checksum_style="sha256"
-            _checksum_value="c08f375793dab0f7351eb7860235f98aab3f0665c9fc17b3058c9990ad4ce287"
+            _checksum_value="ca634b90464c012c714f4e42f7cfbef9ce8d5737750fdb06963664f45d830879"
             _bins="badness"
             _bins_js_array='"badness"'
             _libs=""
@@ -335,7 +335,7 @@ download_binary_and_run_installer() {
             _zip_ext=".tar.gz"
             _zip_depth="0"
             _checksum_style="sha256"
-            _checksum_value="2f9274ea1e837d4f33e014ce0423406d0d4ddbde4bea5acdefe913c9ec78c8fd"
+            _checksum_value="1e33d195f00215c306c12d961842151fb015c860e0c066cd6922184768f6be09"
             _bins="badness"
             _bins_js_array='"badness"'
             _libs=""

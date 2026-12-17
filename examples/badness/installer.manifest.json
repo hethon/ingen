@@ -4,7 +4,7 @@
   "app_name": "Badness",
   "owner": "jolars",
   "repo": "badness",
-  "app_version": "0.28.0",
+  "app_version": "1.0.0",
   "tag": "v{app_version}",
   "base_urls": ["https://github.com/{owner}/{repo}/releases/download/{tag}"],
   "install_paths": ["$XDG_BIN_HOME/", "$XDG_DATA_HOME/../bin", "~/.local/bin"],
@@ -25,42 +25,42 @@
     {
       "id": "badness-aarch64-apple-darwin.tar.gz",
       "target": "aarch64-apple-darwin",
-      "checksum": "sha256:1f796e6a9a3919aaa563dd9600a3a52bc018f13702f54e91ef63a78b6a1d0194"
+      "checksum": "sha256:bc1aaedeeb9b42bd13ebb1d6f84c77e2fd5f76ff4c86835395998ee5baa3253c"
     },
     {
       "id": "badness-aarch64-pc-windows-msvc.zip",
       "target": "aarch64-apple-darwin",
-      "checksum": "sha256:4c68f6f42955a4807ba05276df32241472dbb912df494baa52dd1ea3b27e5b65"
+      "checksum": "sha256:23ef2c03df13159ba805800abc2a3a868289a03ff1ed261e7b74a9a68983338b"
     },
     {
       "id": "badness-aarch64-unknown-linux-gnu.tar.gz",
       "target": "aarch64-unknown-linux-gnu",
-      "checksum": "sha256:08f4eac04f50f7df4b41ef512e24f2be7b05533276e5fac792e4b62b839a9749"
+      "checksum": "sha256:ec7b3ccb4e5e74c157a19fd805f98a21e41bc8edc2dcdafccaf2f76a87fe2517"
     },
     {
       "id": "badness-aarch64-unknown-linux-musl.tar.gz",
       "target": "aarch64-unknown-linux-musl",
-      "checksum": "sha256:d080667c42439c4a86157d1fab88d7d81fdcd5845fb7512f0dffc575949bae6a"
+      "checksum": "sha256:0605bbaddd4c95acf72218d3ce0793ffe06996444595f0a37dcaaba8fe47a91f"
     },
     {
       "id": "badness-x86_64-apple-darwin.tar.gz",
       "target": "x86_64-apple-darwin.tar",
-      "checksum": "sha256:f11813f0ceda732fb9d31e581508a69f749085e246bc8fb5907ae90c26c73877"
+      "checksum": "sha256:0bf28a638a396a6c324ebc83d8fa0e47c67e0d0948a82adeb5fb1de9cd828442"
     },
     {
       "id": "badness-x86_64-pc-windows-msvc.zip",
       "target": "x86_64-pc-windows-msvc",
-      "checksum": "sha256:2c7e3ba9b8ebc6c1b07c604b6a6eb950db8cf353ec7d6ea5daf634ea4dffe783"
+      "checksum": "sha256:4d85c9a71b2af2febe28c881336a479ae8c8dcf16b23b5f7f1031b4746bcf146"
     },
     {
       "id": "badness-x86_64-unknown-linux-gnu.tar.gz",
       "target": "x86_64-unknown-linux-gnu",
-      "checksum": "sha256:c08f375793dab0f7351eb7860235f98aab3f0665c9fc17b3058c9990ad4ce287"
+      "checksum": "sha256:ca634b90464c012c714f4e42f7cfbef9ce8d5737750fdb06963664f45d830879"
     },
     {
       "id": "badness-x86_64-unknown-linux-musl.tar.gz",
       "target": "x86_64-unknown-linux-musl",
-      "checksum": "sha256:2f9274ea1e837d4f33e014ce0423406d0d4ddbde4bea5acdefe913c9ec78c8fd"
+      "checksum": "sha256:1e33d195f00215c306c12d961842151fb015c860e0c066cd6922184768f6be09"
     }
   ]
 }
